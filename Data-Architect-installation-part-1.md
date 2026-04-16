@@ -21,24 +21,30 @@
 
 # 3. Creating a Virtual machine step by step
 
-#### * step 1 click new
-#### * step 2 set a name
-#### * step 3 select a folder
+### * step 1 click new
+### * step 2 set a name
+### * step 3 select a folder
 <img width="799" height="611" alt="image" src="https://github.com/user-attachments/assets/d379ffa0-73fc-406e-a1a4-d0afade74b4e" />
 <img width="893" height="625" alt="image" src="https://github.com/user-attachments/assets/b406da08-62ef-4eb2-a4fe-bf06d29ef4eb" />
 <img width="708" height="617" alt="image" src="https://github.com/user-attachments/assets/367ef6cb-5c67-4206-8b3c-3533c30b8074" />
 
 ### install Linux ISO file - https://drive.google.com/file/d/1KPeb8brlnaAYwJ5tEdM5-r9FICNKN7wJ/view?usp=sharing
-#### step 4 select iso file
+### step 4 select iso file
 <img width="756" height="619" alt="image" src="https://github.com/user-attachments/assets/12562bfb-f1f8-4a3c-a27c-926203b78d6b" />
 <img width="754" height="609" alt="image" src="https://github.com/user-attachments/assets/59b750bb-ae8a-41f8-b7c3-0def76a005a1" />
 <img width="751" height="627" alt="image" src="https://github.com/user-attachments/assets/5d5075c8-682c-45db-ab37-d25a2359a67b" />
-#### step 5 click on skip unattended installation
+***
+
+### step 5 click on skip unattended installation
 <img width="702" height="598" alt="image" src="https://github.com/user-attachments/assets/0acf14ee-d4b8-4d0c-bbb1-09af79959010" />
-#### step 6 select hardware (minimum mamory 4gb & minimum processor 1 cpu required)
+***
+
+### step 6 select hardware (minimum mamory 4gb & minimum processor 1 cpu required)
 <img width="722" height="609" alt="image" src="https://github.com/user-attachments/assets/09f01656-0e20-45f3-8f2e-16fd9d32d7ea" />
-#### step 7 select hard disk (minimum requirment 50gb)
-#### click finish & virtual machine is created "Arup"
+***
+
+### step 7 select hard disk (minimum requirment 50gb)
+### click finish & virtual machine is created "Arup"
 <img width="767" height="605" alt="image" src="https://github.com/user-attachments/assets/afa68bf6-7eea-4886-a38b-3e7c2c7fc392" />
 <img width="1366" height="691" alt="image" src="https://github.com/user-attachments/assets/9a8108a7-78ad-4f8c-a350-ac0aafa949dd" />
 ***
