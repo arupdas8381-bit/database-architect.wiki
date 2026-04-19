@@ -48,8 +48,3 @@
 <img width="767" height="605" alt="image" src="https://github.com/user-attachments/assets/afa68bf6-7eea-4886-a38b-3e7c2c7fc392" />
 <img width="1366" height="691" alt="image" src="https://github.com/user-attachments/assets/9a8108a7-78ad-4f8c-a350-ac0aafa949dd" />
 ***
-
-# 4. install opareting system in virtual machine step by step
-
-
-
