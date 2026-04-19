@@ -40,7 +40,46 @@
 
 ### step 6- After complete installation of 2004 packages, click on 'REBOOT' option.
 <img width="838" height="630" alt="image" src="https://github.com/user-attachments/assets/d4d651b1-0f06-4eaf-860e-b5c5f1d956c2" />
+***
 
+### step 7- After rebooting, screen will appear as shown below, click on 'LICENSE INFORMATION'.
+<img width="865" height="638" alt="image" src="https://github.com/user-attachments/assets/d774b148-66d0-4381-8506-d09c400f7396" />
+***
 
+### step 8- Now click on 'I accept the license aggrement' and click 'DONE'
+<img width="837" height="623" alt="image" src="https://github.com/user-attachments/assets/213a8684-d755-4993-b7eb-59d0b38d4de9" />
+***
+
+### step 9- Now click on 'FINISH CONFIGURATION'
+<img width="815" height="616" alt="image" src="https://github.com/user-attachments/assets/4fc353db-1247-4284-876a-4bf1e27ddfb8" />
+***
+
+### step 10- Click on "NEXT'
+<img width="818" height="616" alt="image" src="https://github.com/user-attachments/assets/8595dd5f-02b2-4d5f-87d3-f4c1835846ff" />
+<img width="807" height="619" alt="image" src="https://github.com/user-attachments/assets/3527a1a3-b4ab-4a22-80f3-d462e72d74dd" />
+<img width="832" height="625" alt="image" src="https://github.com/user-attachments/assets/b3697fa1-8798-459d-908c-9045dc5f20b5" />
+***
+
+### step 11- Select the time zone (as of now Kolkata,India). click 'NEXT'.
+<img width="835" height="632" alt="image" src="https://github.com/user-attachments/assets/8a208f3a-7b33-4ae6-a263-552ff2c8baea" />
+***
+
+### step 12- Click on 'SKIP'
+<img width="816" height="618" alt="image" src="https://github.com/user-attachments/assets/a9df186b-41d9-4fba-94e8-f1d6d8871fed" />
+***
+
+### step 13- Provide username for Administrative Account. Click on 'NEXT'
+<img width="812" height="623" alt="image" src="https://github.com/user-attachments/assets/bfdb752f-c240-4fe5-9900-5a665a4a7ea6" />
+***
+
+### step 14- Set password for the Administrative Account. Click on 'NEXT'
+<img width="831" height="628" alt="image" src="https://github.com/user-attachments/assets/d075764d-9542-460e-a0d9-875ba8c761db" />
+***
+
+# Now OEL (Oracle Enterprise Linux) installation is done.
+## Click on 'Start using oracle linux server' to continue.
+<img width="830" height="625" alt="image" src="https://github.com/user-attachments/assets/e72a5243-22d2-4ca7-9625-ea466ebb42f6" />
+ 
+ 
 
 
