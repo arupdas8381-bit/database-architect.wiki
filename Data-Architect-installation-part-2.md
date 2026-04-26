@@ -78,8 +78,7 @@
 
 # Now OEL (Oracle Enterprise Linux) installation is done.
 ## Click on 'Start using oracle linux server' to continue.
-<img width="830" height="625" alt="image" src="https://github.com/user-attachments/assets/e72a5243-22d2-4ca7-9625-ea466ebb42f6" />
- 
+<img width="830" height="625" alt="image" src="https://github.com/user-attachments/assets/e72a5243-22d2-4ca7-9625-ea466ebb42f6" /> 
  
 
 
