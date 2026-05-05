@@ -39,3 +39,18 @@
 ### Enable the wired for internet connectivity.
 <img width="854" height="636" alt="image" src="https://github.com/user-attachments/assets/8ee12dc8-5ec0-46ae-aca9-7f9de9f70d57" />
 ***
+
+### Login with “root” user.
+#### Now check the connection by using ‘ping google.com’
+#### Open the link given below and find the command as shown below
+#### https://oracle-base.com/articles/19c/oracle-db-19c-installation-on-oracle-linux-7
+<img width="875" height="661" alt="image" src="https://github.com/user-attachments/assets/4811a609-507a-4095-a9f7-feeb77bee083" />
+<img width="943" height="643" alt="image" src="https://github.com/user-attachments/assets/5db5e8c4-84d2-4405-b4da-22538996b77f" />
+***
+
+### Set the password for the user.
+#### Set secure Linux to “permissive” by editing the "/etc/selinux/config " file, making sure the SELINUX flag isset as follows.
+<img width="972" height="645" alt="image" src="https://github.com/user-attachments/assets/68686172-6090-41ae-a275-e85ee51447e4" />
+<img width="868" height="619" alt="image" src="https://github.com/user-attachments/assets/0468c37f-9bf1-453c-b607-7ed794781002" />
+
+
