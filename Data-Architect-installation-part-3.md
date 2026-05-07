@@ -52,5 +52,21 @@
 #### Set secure Linux to “permissive” by editing the "/etc/selinux/config " file, making sure the SELINUX flag isset as follows.
 <img width="972" height="645" alt="image" src="https://github.com/user-attachments/assets/68686172-6090-41ae-a275-e85ee51447e4" />
 <img width="868" height="619" alt="image" src="https://github.com/user-attachments/assets/0468c37f-9bf1-453c-b607-7ed794781002" />
+<img width="844" height="648" alt="image" src="https://github.com/user-attachments/assets/921af71b-f929-4134-92af-20630d2792e6" />
+***
 
+### Find the commands from the above link and execute them as follows:
+<img width="835" height="637" alt="image" src="https://github.com/user-attachments/assets/f8b6f8ac-7ed9-43d5-86a2-74bef8479acc" />
+***
 
+### Use command to select the location of the software: ‘ df -h ’
+<img width="882" height="653" alt="image" src="https://github.com/user-attachments/assets/962971c6-e3b5-4f7c-9994-ee0101c81f80" />
+***
+
+#### • Copy the LINUX.X64_193999_db_home.zip file to the destined location as given below.
+####   • As well as change the ownership and mod for directory ‘/u01’ and ‘/u02’
+<img width="854" height="637" alt="image" src="https://github.com/user-attachments/assets/6417bf32-821e-4352-81de-aef2652e08e0" />
+<img width="875" height="639" alt="image" src="https://github.com/user-attachments/assets/daf0fc32-245b-413d-aa63-1dbb1bd1636c" />
+<img width="868" height="637" alt="image" src="https://github.com/user-attachments/assets/6a27ce98-f679-43ec-89c2-6739545b20f7" />
+<img width="897" height="651" alt="image" src="https://github.com/user-attachments/assets/961d49b4-e35a-4608-8b93-f4e2b866f2f9" />
+<img width="848" height="628" alt="image" src="https://github.com/user-attachments/assets/b929c62f-b5fc-4d31-a0c9-21ebb8d76235" />
